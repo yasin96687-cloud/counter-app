@@ -10,4 +10,4 @@ A simple interactive counter application built with vanilla HTML, CSS, and JavaS
 - HTML5, CSS3, JavaScript (DOM Manipulation, Event Handling)
 
 ## Live Demo
-[Add your GitHub Pages link here after enabling it]
+https://yasin96687-cloud.github.io/counter-app/
